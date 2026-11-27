@@ -1,0 +1,8 @@
+/public/
+/resources/
+.hugo_build.lock
+.DS_Store
+
+# Local review screenshots
+/preview*.jpg
+/github-*.jpg

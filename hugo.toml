@@ -1,0 +1,6 @@
+baseURL = 'https://rhett.severns.net/'
+locale = 'en-us'
+title = 'Rhett Severns | Mechanical Engineering'
+disableKinds = ['taxonomy', 'term', 'RSS']
+[params]
+  description = 'Mechanical engineering portfolio of Rhett Severns, University of Illinois Urbana-Champaign, Expected graduation December 2028. Seeking summer 2028 internships.'
